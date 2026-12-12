@@ -7,13 +7,13 @@ import queue
 import sys
 import threading
 
-from endcord import formatter, peripherals, terminal_utils, tui, utils
+from donacord import formatter, peripherals, terminal_utils, tui, utils
 
 EXT_NAME = "Image Kitty"
-EXT_VERSION = "0.2.0"
-EXT_ENDCORD_VERSION = "1.6.0"
+EXT_VERSION = "0.2.1"
+EXT_DONACORD_VERSION = "1.6.0"
 EXT_DESCRIPTION = "An extension that adds drawing discord emoji, profile pictures and inline images using kitty protocol"
-EXT_SOURCE = "https://github.com/sparklost/endcord-image-kitty"
+EXT_SOURCE = "https://github.com/sparklost/donacord-image-kitty"
 logger = logging.getLogger(__name__)
 support_media = importlib.util.find_spec("PIL") is not None
 
