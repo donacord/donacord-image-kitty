@@ -1,14 +1,14 @@
 # donacord-image-kitty
-An extension for [donacord](https://github.com/sparklost/donacord) discord TUI client, that adds drawing discord emoji, profile pictures and inline images using kitty protocol.  
+An extension for [donacord](https://github.com/donacord/donacord) discord TUI client, that adds drawing discord emoji, profile pictures and inline images using kitty protocol.  
 If running in tmux, dont forget to set `allow-passthrough`.  
-Also check out sixel image protocol extension: [donacord-image-sixel](https://github.com/sparklost/donacord-image-sixel).
+Also check out sixel image protocol extension: [donacord-image-sixel](https://github.com/donacord/donacord-image-sixel).
 
 ## Installing
-See [official extensions documentation](https://github.com/sparklost/donacord/blob/main/docs/extensions.md#installing-extensions) for installing instructions.
+See [official extensions documentation](https://github.com/donacord/donacord/blob/main/docs/extensions.md#installing-extensions) for installing instructions.
 Available options:
 - Git clone into `Extensions` directory located in donacord config directory.
-- Run `donacord -i https://github.com/sparklost/donacord-image-kitty`
-- Or use donacord client-side command `install_extension sparklost/donacord-image-kitty`
+- Run `donacord -i https://github.com/donacord/donacord-image-kitty`
+- Or use donacord client-side command `install_extension donacord/donacord-image-kitty`
 
 ## Configuration
 All extension options are under `[main]` section in donacord config. This extension options are always prefixed with `ext_image_kitty_`.  
